@@ -53,10 +53,10 @@
     },
     {
       "description": "",
-      "large_portion_name": "700мл.",
-      "name": "Finlandia",
-      "price_large":780,
-      "price_small":590,
+      "large_portion_name": "1000мл",
+      "name": "Finlandia в асорт.",
+      "price_large":1000,
+      "price_small":500,
       "short_name": "BA6",
       "small_portion_name": "500мл."
     },
